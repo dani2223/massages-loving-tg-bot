@@ -1,0 +1,12 @@
+.venv/
+myenv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.vscode/
+.idea/
+*.sqlite3
+data/progress.json
+*.log
